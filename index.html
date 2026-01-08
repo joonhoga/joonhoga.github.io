@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>착한가격업소 지도</title>
+  <script src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpClientId=4uozi9vkte"></script>
+</head>
+<body>
+  <h2>📍 착한가격업소 지도</h2>
+  <div id="map" style="width:100%;height:90vh;"></div>
+
+  <script>
+    var map = new naver.maps.Map('map', {
+      center: new naver.maps.LatLng(37.5665, 126.9780),
+      zoom: 12
+    });
+  </script>
+</body>
+</html>
